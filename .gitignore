@@ -1,0 +1,5 @@
+config.json
+data/
+试验区/
+__pycache__/
+*.pyc

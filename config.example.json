@@ -1,0 +1,53 @@
+{
+  "端口": 8765,
+  "工作进度文件": "",
+  "AGENTS文件": "",
+  "默认项目文件夹": "",
+  "检查最多轮数": 2,
+  "叫法": {"主管": "主管", "大活": "大活", "任务单": "任务单", "你": "你"},
+  "大活先确认计划": true,
+  "大活最多任务单数": 6,
+  "任务单最多打回轮数": 2,
+  "主管最多答问数": 3,
+  "开工前最多问几轮": 3,
+  "盯着最多轮数": 5,
+  "盯着最多任务单数": 20,
+  "盯着最长分钟": 120,
+  "盯着查看间隔分钟": 5,
+  "盯着每张单最多纠正次数": 3,
+  "讨论默认轮数": 2,
+  "不@时谁回": "全部开着的",
+  "群聊连锁上限": 6,
+  "项目": [],
+  "类型": ["写", "审", "商讨", "查"],
+  "报到保留小时": 12,
+  "搭档": [],
+  "agents": {
+    "claude": {
+      "名字": "Claude",
+      "程序": "%APPDATA%\\Claude\\claude-code\\*\\*\\claude.exe",
+      "默认模型": "opus",
+      "可选模型": ["opus", "sonnet"],
+      "用量页面": "https://claude.ai/settings/usage"
+    },
+    "codex": {
+      "名字": "Codex",
+      "程序": "%LOCALAPPDATA%\\OpenAI\\Codex\\bin\\*\\codex.exe",
+      "默认模型": "gpt-6.2-sol",
+      "可选模型": ["gpt-6.2-sol", "gpt-6.1-sol"],
+      "用量页面": "https://chatgpt.com/codex/settings/usage"
+    },
+    "agy": {
+      "名字": "Gemini",
+      "别名": ["gemini"],
+      "程序": "agy",
+      "默认模型": "gemini-4-neon-high",
+      "可选模型": ["gemini-4-neon-high", "gemini-4-carbon-high", "gemini-3.8-flash-medium", "gemini-3.8-flash-high", "gemini-4-argon-medium", "gemini-4-hydrogen-medium"],
+      "用量页面": "https://antigravity.google/docs/plans",
+      "用量页面说明": "套餐说明（TUI 输入 /usage）",
+      "额外允许": []
+    }
+  },
+  "不能碰的地方": [],
+  "不能碰的文件夹名": ["secrets"]
+}
